@@ -1,0 +1,5 @@
+# Amazon Universal Scraper
+
+Run:
+pip install -r requirements.txt
+python main.py
